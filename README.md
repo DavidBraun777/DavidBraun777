@@ -6,6 +6,8 @@ I build practical AI and software systems that turn messy operational data into 
 
 My current focus is **evaluation-first agentic AI**: systems that retrieve grounded context, reason over it, evaluate their own outputs, and either improve, escalate, or stop when reliability is low.
 
+My proposed doctoral research focuses on reliable AI that checks its conclusions against evidence, beginning with languages that have limited digital resources.
+
 I come from a full-stack, infrastructure, and cybersecurity background, with experience across Java, Python, React, AWS, automation, CI/CD, and enterprise engineering. Today, I am applying that foundation toward AI systems that can actually survive real-world use: retrieval pipelines, agent orchestration, evaluation frameworks, workflow automation, and domain-specific intelligence tools.
 
 ---
@@ -29,10 +31,15 @@ That is the direction behind my current work in RAG, agentic refinement, workflo
 
 ## 🔭 Current Focus Areas
 
-### **RAGeATM**
-A from-scratch conversational RAG and evaluation framework focused on retrieval quality, grounded generation, failure analysis, and measurable reliability.
+### **[Urarina–Spanish Archival Retrieval](https://www.dbraun.io/research/urarina-hybrid-retrieval)**
+At the University of St. Thomas, I designed and implemented a hybrid-retrieval study for historical Urarina–Spanish archives with Professor Michael Dorin. I selected and integrated the retrieval methods, built the pipeline, designed the evaluations, interpreted the results, and wrote the manuscript.
 
-Current interests include:
+Our paper was accepted at IEEE LA-CCI 2026 and presented by coauthor Michael Dorin. This work supports my proposed doctoral direction in reliable AI for languages with limited digital resources.
+
+### **RAGeATM**
+A small SEIS 767 course prototype using TF-IDF vectors and cosine similarity to retrieve local text and refuse queries when the best match falls below a relevance threshold. It provides offline answer generation and an optional OpenAI generation mode, evaluated with a seven-question sanity benchmark. The current prototype has no conversational memory or agent tools.
+
+Future research interests include:
 
 - Conversational retrieval
 - Query rewriting
@@ -54,9 +61,6 @@ A vertical AI concept for weather-aware operational intelligence, risk analysis,
 
 ### **time2move.io and Client Workflow Systems**
 Applied automation and AI-assisted systems for real businesses, including lead workflows, websites, operational tooling, and measurable client outcomes.
-
-### **Urarina Data / Language Work**
-Academic and technical work involving structured data, language, research support, and applied AI/data workflows.
 
 ---
 
@@ -120,17 +124,18 @@ Academic and technical work involving structured data, language, research suppor
 ### [Vision Inspired Fellowship Group](https://www.dbraun.io/case-studies/vifg-nonprofit-platform) [vifg.org](https://www.vifg.org/home)
 A responsive and accessible website for a nonprofit organization, built with React and Node.js. Includes event-oriented and donation-oriented functionality.
 
-### RAGeATM
-A conversational RAG evaluation project focused on building and explaining retrieval-augmented generation systems from scratch.
+### [RAGeATM](https://github.com/DavidBraun777/RAGeATM)
+A lightweight retrieval prototype using TF-IDF vectors, cosine similarity, and relevance-based refusal, with offline generation and an optional OpenAI mode.
 
-Core themes:
+Implemented scope:
 
-- Retrieval quality
-- Grounded answer generation
-- Conversational context handling
-- Evaluation metrics
-- Failure-mode analysis
+- Local-text retrieval and ranking
+- Relevance thresholds and refusal behavior
+- Retrieval-conditioned answer generation
+- A seven-question sanity benchmark
 - Research-oriented documentation
+
+Conversational memory and agent tools remain future work.
 
 ### [WeatherForge](https://www.dbraun.io/case-studies/weatherforge)
 A weather data pipeline and AI infrastructure project focused on structured data processing, reproducibility, and downstream intelligence.
@@ -217,8 +222,8 @@ I'm interested in serious projects involving:
 
 ## 🎓 Background
 
-- **B.S. in Mathematics, Computer Science, and a minor in Physics** — Augsburg University
-- **Graduate work in Artificial Intelligence**
+- **B.S., Augsburg University** — awarded April 2018; additional Computer Science major completed in 2020. Majors: Mathematics and Computer Science; minor: Physics.
+- **M.S. in Artificial Intelligence, University of St. Thomas** — expected December 2026.
 - **AWS Certified Cloud Practitioner**
 - Former infrastructure and software engineering experience across enterprise environments, including financial services, aviation, retail, and software development.
 
@@ -236,3 +241,4 @@ I'm interested in serious projects involving:
 ## ⚡ Personal Note
 
 I am fluent in sign language and care deeply about using technology to serve people, strengthen communities, and build systems that create real value.
+
