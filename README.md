@@ -217,7 +217,7 @@ I'm interested in serious projects involving:
 
 ## 🎓 Background
 
-- **B.S. in Mathematics, Computer Science, and Physics** — Augsburg University
+- **B.S. in Mathematics, Computer Science, and a minor in Physics** — Augsburg University
 - **Graduate work in Artificial Intelligence**
 - **AWS Certified Cloud Practitioner**
 - Former infrastructure and software engineering experience across enterprise environments, including financial services, aviation, retail, and software development.
